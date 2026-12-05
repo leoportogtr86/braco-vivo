@@ -1,5 +1,7 @@
 # Braço vivo
 
+**Site no GitHub Pages:** [Abrir Braço vivo](https://leoportogtr86.github.io/braco-vivo/)
+
 Site hospedado: https://braco-vivo.leoporto.chatgpt.site
 
 Os estudos ficam no armazenamento deste navegador. Para transferir estudos da versão local para o site, use Exportar arquivo e depois Importar arquivo.
